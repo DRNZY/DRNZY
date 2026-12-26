@@ -17,5 +17,3 @@ Systems, AI agents, and context engineering.
 - **[contextvm](https://github.com/DRNZY/contextvm)** — Context manager and local proxy for AI coding agents that cuts token consumption.
 - **[linerrs](https://github.com/DRNZY/linerrs)** — Lightweight desktop music client in Rust, lighter than the official Electron app.
 - **[PiMedia](https://github.com/DRNZY/PiMedia)** — Local media player and display controller for Raspberry Pi and Linux desktops.
-
-Built in public. No accounts. No ads.
