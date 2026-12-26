@@ -13,6 +13,9 @@ Systems, AI agents, and context engineering.
 ## Projects
 
 - **[ml-playground](https://github.com/DRNZY/ml-playground)** — Learn ML from zero: notebooks, exercises, and the plan.
-- **cadence** — Desktop music studio with synced lyrics, spectrum visualization, and WebAudio DSP.
+- **[pluvia](https://github.com/DRNZY/pluvia)** — Rainmeter-style desktop widgets for Linux, with Wayland layer-shell and Pluvia Studio.
+- **[contextvm](https://github.com/DRNZY/contextvm)** — Context manager and local proxy for AI coding agents that cuts token consumption.
+- **[linerrs](https://github.com/DRNZY/linerrs)** — Lightweight desktop music client in Rust, lighter than the official Electron app.
+- **[PiMedia](https://github.com/DRNZY/PiMedia)** — Local media player and display controller for Raspberry Pi and Linux desktops.
 
 Built in public. No accounts. No ads.
